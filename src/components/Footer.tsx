@@ -15,7 +15,7 @@ export function Footer() {
       <p className="fine">
         Unofficial community app for GIWA Sepolia testnet, not run by GIWA or Upbit. Testnet tokens have no
         value. Open source on{" "}
-        <a href="https://github.com/blackcapeth/giwa-swap" target="_blank" rel="noopener noreferrer">
+        <a href="https://github.com/blackcapweb/giwa-swap" target="_blank" rel="noopener noreferrer">
           GitHub
         </a>
         . Your wallet signs every approval and swap; this site never asks for a recovery phrase.

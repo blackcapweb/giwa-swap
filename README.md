@@ -2,7 +2,7 @@
 
 A public swap app for [Ammora](https://ammora.org) launches on GIWA Sepolia. Quotes and swap transactions are built with [`@ammora-protocol/sdk`](https://www.npmjs.com/package/@ammora-protocol/sdk) `0.3.9`. The visitor's own wallet signs every approval and swap. There is no backend and no private key in the site.
 
-Live app: [https://blackcapeth.github.io/giwa-swap/](https://blackcapeth.github.io/giwa-swap/)
+Live app: [https://blackcapweb.github.io/giwa-swap/](https://blackcapweb.github.io/giwa-swap/)
 
 ## What you can do
 
